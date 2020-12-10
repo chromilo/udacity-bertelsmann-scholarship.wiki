@@ -9,6 +9,7 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - https://sites.google.com/udacity.com/bertelsmann-tech-scholarship/community
 
 **Orientation**
+- Community page https://bit.ly/bertelsmann-tech-community
 
 **Lesson 2**
 
