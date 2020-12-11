@@ -5,7 +5,7 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - https://sites.google.com/udacity.com/bertelsmann-tech-scholarship/community/60-days-of-udacity
 - Accepted challenge Dec 10, 2020
 - Day 1: Edited CML code to include additional design questions for annotators.
-- Day 2: 
+- Day 2: Added automation to my IoT smart plug to make a call out to an astronomy service to detect sunset and if detected, turn on outdoor christmas lights.
 
 **Schedules**
 - https://sites.google.com/udacity.com/bertelsmann-tech-scholarship/community
