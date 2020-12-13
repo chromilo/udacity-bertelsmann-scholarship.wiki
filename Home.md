@@ -16,18 +16,19 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - Community page https://bit.ly/bertelsmann-tech-community
 - Airtable resources https://bit.ly/ai-resources-airtable
 
-**Lesson 2**
-- Airline tweet sentiments loaded into Appen.
+**Part 2**
 - Accuracy = (True Positives + True Negatives) / All Samples
 - Recall(sensitivity) = True Positives / (True Positives + False Negatives)
 - Precision(specificity) = True Positives / (True Positives + False Positives)
 - F1 score = (2 * (Precision * Recall)) / (Precision + Recall)
 
-**Lesson 3**
-- Data annotation 
-  -  bring unstructured, unlabeled data, to a desired, labeled output
+**Part 3**
+- Lesson 2
+> Data annotation 
+  * Airline tweet sentiments loaded into Appen.
+  * bring unstructured, unlabeled data, to a desired, labeled output
 
-**Lesson 4**
+**Part 4**
 - Data annotation 
  
 
