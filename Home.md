@@ -6,6 +6,8 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - Accepted challenge Dec 10, 2020
 - Day 1: Edited CML code to include additional design questions for annotators.
 - Day 2: Added automation to my IoT smart plug to make a call out to an astronomy service to detect sunset and if detected, turn on outdoor christmas lights.
+- Day 3: Added 5 questions to p3 project  and updated project report.
+- Day 4: Started with p4 lesson 1. Completed two quizzes.
 
 **Schedules**
 - https://sites.google.com/udacity.com/bertelsmann-tech-scholarship/community
@@ -15,8 +17,16 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 
 **Lesson 2**
 - Airline tweet sentiments loaded into Appen.
+- Accuracy = (True Positives + True Negatives) / All Samples
+- Recall( = True Positives / (True Positives + False Negatives)
+- Precision(specificity) = True Positives / (True Positives + False Positives)
+- F1 score = (2 * (Precision * Recall)) / (Precision + Recall)
 
 **Lesson 3**
 - Data annotation 
   -  bring unstructured, unlabeled data, to a desired, labeled output
+
+**Lesson 4**
+- Data annotation 
+ 
 
