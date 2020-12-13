@@ -14,11 +14,12 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 
 **Orientation**
 - Community page https://bit.ly/bertelsmann-tech-community
+- Airtable resources https://bit.ly/ai-resources-airtable
 
 **Lesson 2**
 - Airline tweet sentiments loaded into Appen.
 - Accuracy = (True Positives + True Negatives) / All Samples
-- Recall( = True Positives / (True Positives + False Negatives)
+- Recall(sensitivity) = True Positives / (True Positives + False Negatives)
 - Precision(specificity) = True Positives / (True Positives + False Positives)
 - F1 score = (2 * (Precision * Recall)) / (Precision + Recall)
 
