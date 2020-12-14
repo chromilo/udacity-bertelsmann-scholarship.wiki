@@ -11,7 +11,7 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 
 **Schedules**
 - https://sites.google.com/udacity.com/bertelsmann-tech-scholarship/community
-- Applied to Student Leader Program Dec 13, 2020.
+- Applied to Student Leader Program Dec 13, 2020 https://docs.google.com/forms/d/e/1FAIpQLSc-I8qdzWbmrWC-tNUMh98wcVeNSHIAKxFYZKJDX4H__tIo-A/viewform
 
 
 **Orientation**
