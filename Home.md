@@ -7,7 +7,7 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - Day 1: Edited CML code to include additional design questions for annotators.
 - Day 2: Added automation to my IoT smart plug to make a call out to an astronomy service to detect sunset and if detected, turn on outdoor christmas lights.
 - Day 3: Added 5 questions to p3 project  and updated project report.
-- Day 4: Started with p4 lesson 1. Completed two quizzes.
+- Day 4: Started with p4 lesson 1 and completed two quizzes. I went back to p2 and realized I missed quiz in section 11 (Unsupervised vs. Supervised Approaches) so completed that. I added another question for a total of 6 questions to p3 project in Appen dashboard to ensure that I include a test for each 19 data points, thus 117 / 19 = 6+ questions in total. 
 
 **Schedules**
 - https://sites.google.com/udacity.com/bertelsmann-tech-scholarship/community
@@ -33,11 +33,11 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
   - bring unstructured, unlabeled data, to a desired, labeled output
 > Lesson 2
 - Project in Xray medical annotation
-
+- Unsupervised vs. Supervised Approaches
 
 ****Part 4****
 > Lesson 1
-- Modelling
+- Modeling
   - Activation functions
   - Sigmoid function
   - Perceptron = 2*Test + 1*Grade - 18
