@@ -9,8 +9,8 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - Day 3: Added 5 questions to p3 project  and updated project report.
 - Day 4: Started with p4 lesson 1 and completed two quizzes. I went back to p2 and realized I missed quiz in section 11 (Unsupervised vs. Supervised Approaches) so completed that. I added another question for a total of 6 questions to p3 project in Appen dashboard to ensure that I include a test for each 19 data points, thus 117 / 19 = 6+ questions in total. 
 
+
 **Schedules**
-- https://sites.google.com/udacity.com/bertelsmann-tech-scholarship/community
 - Applied to Student Leader Program Dec 13, 2020 https://docs.google.com/forms/d/e/1FAIpQLSc-I8qdzWbmrWC-tNUMh98wcVeNSHIAKxFYZKJDX4H__tIo-A/viewform
 
 
