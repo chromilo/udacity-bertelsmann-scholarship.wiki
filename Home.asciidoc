@@ -13,15 +13,18 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - https://sites.google.com/udacity.com/bertelsmann-tech-scholarship/community
 - Applied to Student Leader Program Dec 13, 2020.
 
+
 **Orientation**
 - Community page https://bit.ly/bertelsmann-tech-community
 - Airtable resources https://bit.ly/ai-resources-airtable
+
 
 ****Part 2****
 - Accuracy = (True Positives + True Negatives) / All Samples
 - Recall(sensitivity) = True Positives / (True Positives + False Negatives)
 - Precision(specificity) = True Positives / (True Positives + False Positives)
 - F1 score = (2 * (Precision * Recall)) / (Precision + Recall)
+
 
 ****Part 3****
 > Lesson 1
@@ -31,10 +34,14 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 > Lesson 2
 - Project in Xray medical annotation
 
+
 ****Part 4****
 > Lesson 1
 - Modelling
   - Activation functions
+  - Sigmoid function
+  - Perceptron = 2*Test + 1*Grade - 18
+
 > Lesson 2
 - Project 
  
