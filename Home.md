@@ -19,6 +19,7 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - Airtable resources https://bit.ly/ai-resources-airtable
 
 **AMA**
+- Dec 8, 2020 https://docs.google.com/document/d/1a5S_XIAF7wSRbmSdarSyK6ll6tMvlcLQps234AihEdg/edit
 - Dec 14, 2020 https://docs.google.com/document/d/1fCa1x5vfeS2GKswzaaUB6SSSVh39T2hRDbvgeV-eQoA/edit
 
 **Study Groups**
