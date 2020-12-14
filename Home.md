@@ -21,6 +21,9 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 **AMA**
 - Dec 14, 2020 https://docs.google.com/document/d/1fCa1x5vfeS2GKswzaaUB6SSSVh39T2hRDbvgeV-eQoA/edit
 
+**Study Groups**
+- Request form https://sites.google.com/udacity.com/bertelsmann-tech-scholarship/community/study-groups
+
 ****Part 2****
 - Accuracy = (True Positives + True Negatives) / All Samples
 - Recall(sensitivity) = True Positives / (True Positives + False Negatives)
