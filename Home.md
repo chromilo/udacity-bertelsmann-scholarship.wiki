@@ -24,11 +24,11 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - F1 score = (2 * (Precision * Recall)) / (Precision + Recall)
 
 ****Part 3****
-> Lesson 2
+> Lesson 1
 - Data annotation 
   - Airline tweet sentiments loaded into Appen.
   - bring unstructured, unlabeled data, to a desired, labeled output
-> Lesson 3
+> Lesson 2
 - Project in Xray medical annotation
 
 ****Part 4****
