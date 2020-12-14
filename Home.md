@@ -32,6 +32,10 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - Project in Xray medical annotation
 
 ****Part 4****
-- Data annotation 
+> Lesson 1
+- Modelling
+  - Activation functions
+> Lesson 2
+- Project 
  
 
