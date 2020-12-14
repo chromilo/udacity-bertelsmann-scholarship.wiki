@@ -18,6 +18,8 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - Community page https://bit.ly/bertelsmann-tech-community
 - Airtable resources https://bit.ly/ai-resources-airtable
 
+**AMA**
+- Dec 14, 2020 https://docs.google.com/document/d/1fCa1x5vfeS2GKswzaaUB6SSSVh39T2hRDbvgeV-eQoA/edit
 
 ****Part 2****
 - Accuracy = (True Positives + True Negatives) / All Samples
