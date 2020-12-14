@@ -32,7 +32,7 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
   - Airline tweet sentiments loaded into Appen.
   - bring unstructured, unlabeled data, to a desired, labeled output
 > Lesson 2
-- Project in Xray medical annotation
+- Project in Xray medical annotation https://github.com/chromilo/udacity-bertelsmann-scholarship/blob/main/p3-creating%20dataset/project-proposal-xraydataset.pdf
 - Unsupervised vs. Supervised Approaches
 
 ****Part 4****
