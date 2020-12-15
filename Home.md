@@ -1,6 +1,6 @@
 Welcome to the udacity-bertelsmann-scholarship wiki!
 
-**60 Days of Udacity Challenge!**
+# **60 Days of Udacity Challenge!**
 - https://docs.google.com/forms/d/e/1FAIpQLSfMt6wed-JbCY3JPbLzMvo4DMN9XFToawZtK_Mwq28UuMkL6A/viewform
 - https://sites.google.com/udacity.com/bertelsmann-tech-scholarship/community/60-days-of-udacity
 - Accepted challenge Dec 10, 2020
@@ -10,11 +10,11 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - Day 4: Started with p4 lesson 1 and completed two quizzes. I went back to p2 and realized I missed quiz in section 11 (Unsupervised vs. Supervised Approaches) so completed that. I added another question for a total of 6 questions to p3 project in Appen dashboard to ensure that I include a test for each 19 data points, thus 117 / 19 = 6+ questions in total. 
 
 
-**Schedules**
+# **Schedules**
 - Applied to Student Leader Program Dec 13, 2020 https://docs.google.com/forms/d/e/1FAIpQLSc-I8qdzWbmrWC-tNUMh98wcVeNSHIAKxFYZKJDX4H__tIo-A/viewform
 
 
-**Orientation**
+# **Resources**
 - Community page https://bit.ly/bertelsmann-tech-community
 - Airtable resources https://bit.ly/ai-resources-airtable
 
@@ -26,30 +26,34 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 **Study Groups**
 - Request form https://sites.google.com/udacity.com/bertelsmann-tech-scholarship/community/study-groups
 
-****Part 2****
+# ****Part 2 - Intro to AI****
 - Accuracy = (True Positives + True Negatives) / All Samples
 - Recall(sensitivity) = True Positives / (True Positives + False Negatives)
 - Precision(specificity) = True Positives / (True Positives + False Positives)
 - F1 score = (2 * (Precision * Recall)) / (Precision + Recall)
 
 
-****Part 3****
-> Lesson 1
+# ****Part 3 - Creating a Dataset****
+## > Lesson 1
 - Data annotation 
   - Airline tweet sentiments loaded into Appen.
   - bring unstructured, unlabeled data, to a desired, labeled output
-> Lesson 2
+## > Lesson 2
 - Project in Xray medical annotation https://github.com/chromilo/udacity-bertelsmann-scholarship/blob/main/p3-creating%20dataset/project-proposal-xraydataset.pdf
 - Unsupervised vs. Supervised Approaches
 
-****Part 4****
-> Lesson 1
+# ****Part 4 - Build a Model****
+## > Lesson 1
 - Modeling
   - Activation functions
   - Sigmoid function
-  - Perceptron = 2*Test + 1*Grade - 18
+  - Perceptron = 2 * Test + 1 * Grade - 18
+  - Transfer Learning
+  - Automated ML
 
-> Lesson 2
+## > Lesson 2
 - Project 
+
+
  
 
