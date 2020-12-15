@@ -8,7 +8,7 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - Day 2: Added automation to my IoT smart plug to make a call out to an astronomy service to detect sunset and if detected, turn on outdoor christmas lights.
 - Day 3: Added 5 questions to p3 project  and updated project report.
 - Day 4: Started with p4 lesson 1 and completed two quizzes. I went back to p2 and realized I missed quiz in section 11 (Unsupervised vs. Supervised Approaches) so completed that. I added another question for a total of 6 questions to p3 project in Appen dashboard to ensure that I include a test for each 19 data points, thus 117 / 19 = 6+ questions in total. 
-
+- Day 5: Finished p4 lesson 1 including quiz that makes use of confusion matrix. Starting to realize AI practical uses everywhere including this robotic pool cleaner at YMCA. I think this pool cleaner is similar to the iRobot vacuum cleaner in that the same sensors are used to sense if there is a wall in the way. Transfer Learning ML is probably used here to copy the same data model for first few layers but classified in the output layer to work in a pool environment for the robotic pool cleaner. The output layer will likely have additional inputs like checking for mold, etc. The YMCA pool is still closed due to covid but am excited nevertheless to see some activity on the pool deck. 
 
 # **Schedules**
 - Applied to Student Leader Program Dec 13, 2020 https://docs.google.com/forms/d/e/1FAIpQLSc-I8qdzWbmrWC-tNUMh98wcVeNSHIAKxFYZKJDX4H__tIo-A/viewform
