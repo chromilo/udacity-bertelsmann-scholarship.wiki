@@ -53,7 +53,9 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 
 ## > Lesson 2
 - Project 
-
+  - Free tier limits https://cloud.google.com/free/docs/gcp-free-tier?utm_source=google&utm_medium=email&utm_content=email1Bwelcome&utm_campaign=FY20-Q3-email1Bwelcome#free-tier-usage-limits
+  - Activated GCP free-tier account.
+  - Setup Google Cloud Storage free-tier account in us-west1
 
  
 
