@@ -53,7 +53,7 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
   - Automated ML
 
 ## > Lesson 2
-- Project 
+- Project to build a model https://github.com/chromilo/udacity-bertelsmann-scholarship/blob/main/p4-google%20autoML/automl-modeling-report-all-fixed.pdf
   - Free tier limits https://cloud.google.com/free/docs/gcp-free-tier?utm_source=google&utm_medium=email&utm_content=email1Bwelcome&utm_campaign=FY20-Q3-email1Bwelcome#free-tier-usage-limits
   - Activated GCP free-tier account.
   - Setup Google Cloud Storage free-tier account in us-west1, used to store the CSV dataset that I upload to GCP.
