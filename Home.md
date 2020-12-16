@@ -26,6 +26,7 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 
 **Study Groups**
 - Request form https://sites.google.com/udacity.com/bertelsmann-tech-scholarship/community/study-groups
+- New study group created called "Pinoi_and_Pin.ai"  
 
 # ****Part 2 - Intro to AI****
 - Accuracy = (True Positives + True Negatives) / All Samples
