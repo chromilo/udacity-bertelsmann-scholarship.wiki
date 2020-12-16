@@ -9,6 +9,7 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - Day 3: Added 5 questions to p3 project  and updated project report.
 - Day 4: Started with p4 lesson 1 and completed two quizzes. I went back to p2 and realized I missed quiz in section 11 (Unsupervised vs. Supervised Approaches) so completed that. I added another question for a total of 6 questions to p3 project in Appen dashboard to ensure that I include a test for each 19 data points, thus 117 / 19 = 6+ questions in total. 
 - Day 5: Finished p4 lesson 1 including confusion matrix quiz. Starting to see AI practical uses everywhere including this robotic pool cleaner at YMCA. I think this pool cleaner is similar to the iRobot vacuum cleaner in that the same sensors are used to sense wall obstructions. “Transfer Learning” ML is probably used here to copy the pre-trained network for the first few layers but the output layer  is tuned to work in a pool environment like checking for mold for example. The YMCA pool is still closed due to covid but am excited nevertheless to see some activity on the pool deck. 
+- Day 6: Started on p4 lesson 2 project. I signed up for a Google Cloud Platform free-trial for 90 days and $390 to spend. This trial expires in Mar 2021. Created an AutoML Vision classification project and setup a standard Google Cloud Storage free-tier account in the us-west1 region (single region only) which will be used to store the CSV dataset that I upload to GCP. I picked 100 Chest X-Ray Images each for normal/pneumonia for my new AutoML dataset and uploaded the zipped file to GCP which is now importing the images into the dataset.
 
 # **Schedules**
 - Applied to Student Leader Program Dec 13, 2020 https://docs.google.com/forms/d/e/1FAIpQLSc-I8qdzWbmrWC-tNUMh98wcVeNSHIAKxFYZKJDX4H__tIo-A/viewform
@@ -55,7 +56,9 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - Project 
   - Free tier limits https://cloud.google.com/free/docs/gcp-free-tier?utm_source=google&utm_medium=email&utm_content=email1Bwelcome&utm_campaign=FY20-Q3-email1Bwelcome#free-tier-usage-limits
   - Activated GCP free-tier account.
-  - Setup Google Cloud Storage free-tier account in us-west1
+  - Setup Google Cloud Storage free-tier account in us-west1, used to store the CSV dataset that I upload to GCP.
+  - Uploaded 100 Chest X-Ray Images each for normal/pneumonia my new AutoMLDataset.
+  - Run the training for 8 hours. Training is free for 40 hours https://cloud.google.com/vision/automl/pricing?_ga=2.75213266.-1525791045.1605995915
 
  
 
