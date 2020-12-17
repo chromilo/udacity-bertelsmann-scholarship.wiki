@@ -10,6 +10,7 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
 - Day 4: Started with p4 lesson 1 and completed two quizzes. I went back to p2 and realized I missed quiz in section 11 (Unsupervised vs. Supervised Approaches) so completed that. I added another question for a total of 6 questions to p3 project in Appen dashboard to ensure that I include a test for each 19 data points, thus 117 / 19 = 6+ questions in total. 
 - Day 5: Finished p4 lesson 1 including confusion matrix quiz. Starting to see AI practical uses everywhere including this robotic pool cleaner at YMCA. I think this pool cleaner is similar to the iRobot vacuum cleaner in that the same sensors are used to sense wall obstructions. “Transfer Learning” ML is probably used here to copy the pre-trained network for the first few layers but the output layer  is tuned to work in a pool environment like checking for mold for example. The YMCA pool is still closed due to covid but am excited nevertheless to see some activity on the pool deck. 
 - Day 6: Started training my model for p4 lesson 2 project (currently running for 8 hours). I signed up for a Google Cloud Platform free-trial for 90 days and $390 to spend. This trial expires in Mar 2021. Created an AutoML Vision classification project and setup a standard Google Cloud Storage free-tier account in the us-west1 region (single region only) which will be used to store the CSV dataset that I upload to GCP. I picked 100 Chest X-Ray Images each for normal/pneumonia for my new AutoML dataset and uploaded the zipped file to GCP which is now importing the images into the dataset.
+- Day 7: Completed first model "Binary Classifier with Clean/Balanced Data" for p4 lesson 2 project. Adding 3 additional models to the project, with cleanunbalanced, dirtybalanced, and 3class datasets. The wording "score threshold" appears to have changed to "confidence threshold" on the GCP Vision dashboard so that confused my a little. Completed the AutoML Model Report for Binary Classifier with Clean/Balanced Data only. 
 
 # **Schedules**
 - Applied to Student Leader Program Dec 13, 2020 https://docs.google.com/forms/d/e/1FAIpQLSc-I8qdzWbmrWC-tNUMh98wcVeNSHIAKxFYZKJDX4H__tIo-A/viewform
@@ -41,7 +42,7 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
   - Airline tweet sentiments loaded into Appen.
   - bring unstructured, unlabeled data, to a desired, labeled output
 ## > Lesson 2
-- Project in Xray medical annotation https://github.com/chromilo/udacity-bertelsmann-scholarship/blob/main/p3-creating%20dataset/project-proposal-xraydataset.pdf
+- Project in Xray medical annotation (link to project report removed to avoid any potential plagiarism)
 - Unsupervised vs. Supervised Approaches
 
 # ****Part 4 - Build a Model****
@@ -54,7 +55,7 @@ Welcome to the udacity-bertelsmann-scholarship wiki!
   - Automated ML
 
 ## > Lesson 2
-- Project to build a model https://github.com/chromilo/udacity-bertelsmann-scholarship/blob/main/p4-google%20autoML/automl-modeling-report-all-fixed.pdf
+- Project to build a model (link to project report removed to avoid any potential plagiarism)
   - Free tier limits https://cloud.google.com/free/docs/gcp-free-tier?utm_source=google&utm_medium=email&utm_content=email1Bwelcome&utm_campaign=FY20-Q3-email1Bwelcome#free-tier-usage-limits
   - Activated GCP free-tier account.
   - Setup Google Cloud Storage free-tier account in us-west1, used to store the CSV dataset that I upload to GCP.
