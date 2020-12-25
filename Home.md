@@ -70,5 +70,9 @@ Also played around with GCP Vision API to OCR the handwriting from one of the st
   - Uploaded 100 Chest X-Ray Images each for normal/pneumonia my new AutoMLDataset.
   - Run the model training for 8 hours. Training is free for 40 hours https://cloud.google.com/vision/automl/pricing?_ga=2.75213266.-1525791045.1605995915
 
- 
+# ****Part 5 - Measuring Impact and Updating Models****
+## > Lesson 1 - Measuring Business Impact and Mitigating Bias
 
+## > Lesson 2 - Video Annotation
+
+## > Lesson 3 - Capstone Project
