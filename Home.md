@@ -34,7 +34,7 @@ Also played around with GCP Vision API to OCR the handwriting from one of the st
 # **Resources**
 - Community page https://bit.ly/bertelsmann-tech-community
 - Group calendar https://calendar.google.com/calendar/u/0/embed?src=c_qj2i5dc35o5colbm6cjc0avlnk@group.calendar.google.com&ctz=America/Los_Angeles
-- Airtable resources https://bit.ly/ai-resources-airtable
+- Airtable resources https://bit.ly/ai-resources-airtable or https://airtable.com/shrkZQirGiyfdi9pG/tbltMRekRoCX9jO
 - Personal blog of scholarship experience https://www.aminsolutions.com/2020/12/60-days-of-udacity-bertelsmann.html
 
 **AMA**
